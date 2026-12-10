@@ -1,0 +1,149 @@
+.container {
+  width: 100%;
+  max-width: 320px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+.section,
+.footer {
+  padding-block: 96px;
+}
+
+.header .container {
+  justify-content: space-between;
+}
+
+.header .logo { padding-block: 16px; }
+
+.header-nav,
+.header-contacts,
+.feature-icon {
+  display: none;
+}
+
+.hero {
+  padding-block: 72px;
+  background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), image-set(url("../images/office-mobile@1x.jpg") 1x, url("../images/office-mobile@2x.jpg") 2x);
+}
+
+.hero-title {
+  max-width: 220px;
+  margin-bottom: 72px;
+  font-size: 36px;
+  line-height: 1.11;
+}
+
+.features-list,
+.team-list {
+  flex-direction: column;
+  gap: 72px;
+}
+
+.features-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.11;
+}
+
+.team-list {
+  align-items: center;
+}
+
+.team-card {
+  width: 264px;
+  max-width: 100%;
+}
+
+.portfolio ul {
+  flex-direction: column;
+  gap: 48px;
+}
+
+.portfolio-card {
+  width: 100%;
+}
+
+.portfolio-media img {
+  width: 100%;
+}
+
+.footer .container {
+  flex-direction: column;
+  align-items: center;
+  gap: 72px;
+}
+
+.footer .container > :first-child,
+.subscribe-form {
+  margin: 0;
+}
+
+.footer .container > :first-child,
+.footer-social-title,
+.subscribe-title {
+  text-align: center;
+}
+
+.footer-copy {
+  text-align: left;
+}
+
+.subscribe-form,
+.subscribe-fields,
+.subscribe-fields input {
+  width: 100%;
+}
+
+.subscribe-fields {
+  justify-content: center;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .container { max-width: 768px; }
+  .header .container { min-height: 72px; }
+  .header .logo { padding-block: 0; }
+  .header-nav, .header-contacts { display: block; }
+  .header-nav { margin-left: 0; }
+  .header-contacts { margin-left: 0; }
+  .header-contact-list { flex-direction: column; gap: 8px; }
+  .header-contact-link { padding: 0; font-size: 12px; }
+  .hero { padding-block: 112px; background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), image-set(url("../images/office-tablet@1x.jpg") 1x, url("../images/office-tablet@2x.jpg") 2x); }
+  .hero-title { max-width: 496px; margin-bottom: 36px; font-size: 56px; line-height: 1.07; }
+  .features-list, .team-list { flex-flow: row wrap; gap: 72px 24px; }
+  .features-item { flex: 0 0 calc((100% - 24px) / 2); }
+  .features-title { text-align: left; }
+  .team-list { max-width: 552px; margin-inline: auto; }
+  .team-card { flex: 0 0 264px; }
+  .portfolio ul { flex-flow: row wrap; gap: 72px 24px; }
+  .portfolio-card { flex: 0 0 calc((100% - 24px) / 2); }
+  .footer .container { flex-flow: row wrap; align-items: flex-start; gap: 72px 24px; padding-inline: 108px 16px; }
+  .footer .container > :first-child, .footer-social-title, .subscribe-title { text-align: left; }
+  .subscribe-fields { justify-content: flex-start; }
+  .subscribe-fields input { width: 264px; }
+}
+
+@media (min-width: 1158px) {
+  .container { max-width: 1158px; padding-inline: 15px; }
+  .section { padding-block: 120px; }
+  .header .container { justify-content: flex-start; }
+  .header-nav { margin-left: 76px; }
+  .header-contacts { margin-left: auto; }
+  .header-contact-list { flex-direction: row; gap: 40px; }
+  .header-contact-link { padding-block: 24px; font-size: 16px; }
+  .hero { padding-block: 188px; background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), image-set(url("../images/office-desktop@1x.jpg") 1x, url("../images/office-desktop@2x.jpg") 2x); }
+  .hero-title { margin-bottom: 48px; }
+  .feature-icon { display: grid; }
+  .features-list, .team-list { gap: 24px; }
+  .features-item { flex: 1; }
+  .features-title { font-size: 20px; font-weight: 500; line-height: 1.2; }
+  .team-list { max-width: none; }
+  .portfolio ul { gap: 48px 24px; }
+  .portfolio-card { flex-basis: calc((100% - 48px) / 3); }
+  .footer { padding-block: 100px; }
+  .footer .container { padding-inline: 15px; gap: 0; }
+  .footer .container > :first-child { margin-right: 120px; }
+  .subscribe-form { width: auto; margin-left: auto; }
+}

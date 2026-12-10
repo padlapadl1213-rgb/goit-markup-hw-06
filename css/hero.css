@@ -1,0 +1,21 @@
+.hero { background-color: #2e2f42; }
+.hero-title { color: #fff; font-size: 56px; line-height: 1.07; letter-spacing: 0.02em; text-align: center; }
+.hero-button { color: #fff; background-color: #4d5ae5; font-weight: 500; line-height: 1.5; letter-spacing: 0.04em; cursor: pointer; }
+.hero-button:hover, .hero-button:focus { background-color: #404bbf; }
+.hero { padding-block: 188px; text-align: center; }
+.hero-title { max-width: 496px; margin: 0 auto 48px; }
+.hero-button { display: block; margin-inline: auto; min-width: 169px; padding: 16px 32px; border: 0; border-radius: 4px; }
+
+.hero {
+  max-width: 1440px;
+  margin: 0 auto;
+  background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url("../images/people-office.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.hero-button {
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}

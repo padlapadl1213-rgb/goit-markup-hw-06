@@ -1,0 +1,14 @@
+.features { background-color: #fff; }
+.features-list { display: flex; gap: 24px; }
+.features-item { flex: 1; }
+.features-title { margin-bottom: 8px; }
+
+.feature-icon {
+  display: grid;
+  height: 112px;
+  margin-bottom: 8px;
+  place-items: center;
+  border: 1px solid #8e8f99;
+  border-radius: 4px;
+  background-color: #f4f4fd;
+}

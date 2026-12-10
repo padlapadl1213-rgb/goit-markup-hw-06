@@ -1,0 +1,11 @@
+@media (prefers-reduced-motion: reduce) {
+  .header-nav-link,
+  .header-contact-link,
+  .hero-button,
+  .team .social-link,
+  .footer .social-link,
+  .portfolio-card,
+  .portfolio-overlay {
+    transition: none;
+  }
+}
