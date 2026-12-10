@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Studio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&amp;family=Roboto:wght@400;500;700&amp;display=swap" />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <header id="header" class="header">
+      <div class="container">
+        <a href="./index.html" class="logo"><span>Web</span>Studio</a>
+        <button class="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-controls="mobile-menu" aria-expanded="false" data-open-menu>
+          <svg width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#menu"></use></svg>
+        </button>
+        <nav class="header-nav">
+          <ul class="header-nav-list">
+            <li><a class="header-nav-link is-active" href="#features" aria-current="location">Features</a></li>
+            <li><a class="header-nav-link" href="#team">Team</a></li>
+            <li><a class="header-nav-link" href="#portfolio">Portfolio</a></li>
+          </ul>
+        </nav>
+        <address class="header-contacts">
+          <ul class="header-contact-list">
+            <li><a class="header-contact-link" href="mailto:info@devstudio.com">info@devstudio.com</a></li>
+            <li><a class="header-contact-link" href="tel:+110001111111">+11 (000) 111-11-11</a></li>
+          </ul>
+        </address>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="section hero">
+        <div class="container">
+          <h1 class="hero-title">Effective Solutions for Your Business</h1>
+          <button class="hero-button" type="button" data-open-modal>Order Service</button>
+        </div>
+      </section>
+
+      <section id="features" class="section features">
+        <div class="container">
+          <h2 class="sr-only">Our Features</h2>
+          <ul class="features-list">
+            <li class="features-item">
+              <div class="feature-icon"><svg width="64" height="64" aria-hidden="true"><use href="./images/icons.svg#strategy"></use></svg></div>
+              <h3 class="features-title">Strategy</h3>
+              <p>Our goal is to identify the business problem to walk away with the perfect and creative solution.</p>
+            </li>
+            <li class="features-item">
+              <div class="feature-icon"><svg width="64" height="64" aria-hidden="true"><use href="./images/icons.svg#punctuality"></use></svg></div>
+              <h3 class="features-title">Punctuality</h3>
+              <p>Bring the key message to the brand's audience for the best price within the shortest possible time.</p>
+            </li>
+            <li class="features-item">
+              <div class="feature-icon"><svg width="64" height="64" aria-hidden="true"><use href="./images/icons.svg#diligence"></use></svg></div>
+              <h3 class="features-title">Diligence</h3>
+              <p>Research and confirm brands with the strongest digital growth opportunities and minimize risk.</p>
+            </li>
+            <li class="features-item">
+              <div class="feature-icon"><svg width="64" height="64" aria-hidden="true"><use href="./images/icons.svg#technologies"></use></svg></div>
+              <h3 class="features-title">Technologies</h3>
+              <p>Design practice focused on digital experiences. We bring forth a deep passion for problem-solving.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="team" class="section team">
+        <div class="container">
+          <h2 class="team-title">Our Team</h2>
+          <ul class="team-list">
+            <li class="team-card">
+              <img src="./images/mark-guerrero.jpg" srcset="./images/mark-guerrero.jpg 1x, ./images/mark-guerrero@2x.jpg 2x" alt="Mark Guerrero" width="264" />
+              <div class="team-copy">
+                <h3 class="team-name">Mark Guerrero</h3>
+                <p>Product Designer</p>
+                <ul class="social-links" aria-label="Social media">
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#instagram" aria-label="Instagram">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#instagram"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#twitter" aria-label="Twitter">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#twitter"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#facebook" aria-label="Facebook">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#facebook"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#linkedin" aria-label="LinkedIn">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#linkedin"></use></svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="team-card">
+              <img src="./images/tom-ford.jpg" srcset="./images/tom-ford.jpg 1x, ./images/tom-ford@2x.jpg 2x" alt="Tom Ford" width="264" />
+              <div class="team-copy">
+                <h3 class="team-name">Tom Ford</h3>
+                <p>Frontend Developer</p>
+                <ul class="social-links" aria-label="Social media">
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#instagram" aria-label="Instagram">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#instagram"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#twitter" aria-label="Twitter">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#twitter"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#facebook" aria-label="Facebook">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#facebook"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#linkedin" aria-label="LinkedIn">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#linkedin"></use></svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="team-card">
+              <img src="./images/camila-garcia.jpg" srcset="./images/camila-garcia.jpg 1x, ./images/camila-garcia@2x.jpg 2x" alt="Camila Garcia" width="264" />
+              <div class="team-copy">
+                <h3 class="team-name">Camila Garcia</h3>
+                <p>Marketing</p>
+                <ul class="social-links" aria-label="Social media">
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#instagram" aria-label="Instagram">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#instagram"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#twitter" aria-label="Twitter">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#twitter"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#facebook" aria-label="Facebook">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#facebook"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#linkedin" aria-label="LinkedIn">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#linkedin"></use></svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="team-card">
+              <img src="./images/daniel-wilson.jpg" srcset="./images/daniel-wilson.jpg 1x, ./images/daniel-wilson@2x.jpg 2x" alt="Daniel Wilson" width="264" />
+              <div class="team-copy">
+                <h3 class="team-name">Daniel Wilson</h3>
+                <p>UI Designer</p>
+                <ul class="social-links" aria-label="Social media">
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#instagram" aria-label="Instagram">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#instagram"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#twitter" aria-label="Twitter">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#twitter"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#facebook" aria-label="Facebook">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#facebook"></use></svg>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="social-link" href="./images/icons.svg#linkedin" aria-label="LinkedIn">
+                      <svg width="16" height="16" aria-hidden="true"><use href="./images/icons.svg#linkedin"></use></svg>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section id="portfolio" class="section portfolio">
+        <div class="container">
+          <h2>Our Portfolio</h2>
+          <ul>
+            <li class="portfolio-card" tabindex="0">
+              <div class="portfolio-media">
+                <img src="./images/portfolio-1.jpg" srcset="./images/portfolio-1.jpg 1x, ./images/portfolio-1@2x.jpg 2x" alt="Banking App" width="360" />
+                <p class="portfolio-overlay">A mobile banking interface for reviewing balances and managing payments.</p>
+              </div>
+              <div class="portfolio-copy">
+                <h3>Banking App</h3>
+                <p>App</p>
+              </div>
+            </li>
+            <li class="portfolio-card" tabindex="0">
+              <div class="portfolio-media">
+                <img src="./images/portfolio-2.jpg" srcset="./images/portfolio-2.jpg 1x, ./images/portfolio-2@2x.jpg 2x" alt="Cashless Payment" width="360" />
+                <p class="portfolio-overlay">A checkout concept that lets customers pay with a locally displayed QR code.</p>
+              </div>
+              <div class="portfolio-copy">
+                <h3>Cashless Payment</h3>
+                <p>Marketing</p>
+              </div>
+            </li>
+            <li class="portfolio-card" tabindex="0">
+              <div class="portfolio-media">
+                <img src="./images/portfolio-3.jpg" srcset="./images/portfolio-3.jpg 1x, ./images/portfolio-3@2x.jpg 2x" alt="Meditation App" width="360" />
+                <p class="portfolio-overlay">A desktop and mobile interface for discovering guided meditation sessions.</p>
+              </div>
+              <div class="portfolio-copy">
+                <h3>Meditation App</h3>
+                <p>App</p>
+              </div>
+            </li>
+            <li class="portfolio-card" tabindex="0">
+              <div class="portfolio-media">
+                <img src="./images/portfolio-4.jpg" srcset="./images/portfolio-4.jpg 1x, ./images/portfolio-4@2x.jpg 2x" alt="Taxi Service" width="360" />
+                <p class="portfolio-overlay">A transport service concept with a clear path from booking to pickup.</p>
+              </div>
+              <div class="portfolio-copy">
+                <h3>Taxi Service</h3>
+                <p>Marketing</p>
+              </div>
+            </li>
+            <li class="portfolio-card" tabindex="0">
+              <div class="portfolio-media">
+                <img src="./images/portfolio-5.jpg" srcset="./images/portfolio-5.jpg 1x, ./images/portfolio-5@2x.jpg 2x" alt="Screen Illustrations" width="360" />
+                <p class="portfolio-overlay">A set of digital illustrations designed for mobile screens.</p>
+              </div>
+              <div class="portfolio-copy">
+                <h3>Screen Illustrations</h3>
+                <p>Design</p>
+              </div>
+            </li>
+            <li class="portfolio-card" tabindex="0">
+              <div class="portfolio-media">
+                <img src="./images/portfolio-6.jpg" srcset="./images/portfolio-6.jpg 1x, ./images/portfolio-6@2x.jpg 2x" alt="Online Courses" width="360" />
+                <p class="portfolio-overlay">An online learning concept for browsing courses and tracking progress.</p>
+              </div>
+              <div class="portfolio-copy">
+                <h3>Online Courses</h3>
+                <p>Marketing</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer">
+      <div class="container">
+        <div>
+          <a href="./index.html" class="logo"><span>Web</span>Studio</a>
+          <p class="footer-copy">Increase the flow of customers and sales for your business with digital marketing &amp; growth solutions.</p>
+        </div>
+        <div>
+          <p class="footer-social-title">Social media</p>
+          <ul class="social-links" aria-label="Social media">
+            <li>
+              <a class="social-link" href="https://www.instagram.com/" aria-label="Instagram">
+                <svg width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#instagram"></use></svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-link" href="https://twitter.com/" aria-label="Twitter">
+                <svg width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#twitter"></use></svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-link" href="https://www.facebook.com/" aria-label="Facebook">
+                <svg width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#facebook"></use></svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-link" href="https://www.linkedin.com/" aria-label="LinkedIn">
+                <svg width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#linkedin"></use></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="subscribe-form">
+          <p class="subscribe-title">Subscribe</p>
+          <form data-demo-form>
+            <label class="sr-only" for="subscribe-email">Email address</label>
+            <div class="subscribe-fields">
+              <input id="subscribe-email" name="email" type="email" placeholder="E-mail" required />
+              <button type="submit">
+                Subscribe
+                <svg width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#send"></use></svg>
+              </button>
+            </div>
+            <p class="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </footer>
+    <div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden>
+      <button class="mobile-menu-close" type="button" data-close-menu aria-label="Close navigation">
+        <svg width="8" height="8" aria-hidden="true"><use href="./images/icons.svg#close"></use></svg>
+      </button>
+      <nav aria-label="Mobile primary">
+        <ul class="mobile-menu-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+        </ul>
+      </nav>
+      <address class="mobile-menu-contacts">
+        <ul>
+          <li><a href="tel:+110001111111">+11 (000) 111-11-11</a></li>
+          <li><a href="mailto:info@devstudio.com">info@devstudio.com</a></li>
+        </ul>
+      </address>
+    </div>
+    <div id="modal" class="backdrop" hidden>
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+        <button type="button" class="modal-close" aria-label="Close" data-close-modal>
+          <svg width="8" height="8" aria-hidden="true"><use href="./images/icons.svg#close"></use></svg>
+        </button>
+        <p id="modal-title" class="modal-title">Leave your contacts and we will call you back</p>
+        <form class="contact-form" data-demo-form>
+          <label for="contact-name">Name</label>
+          <div class="modal-field">
+            <input id="contact-name" name="name" type="text" autocomplete="name" required />
+            <svg width="18" height="24" aria-hidden="true"><use href="./images/icons.svg#person"></use></svg>
+          </div>
+          <label for="contact-phone">Phone</label>
+          <div class="modal-field">
+            <input id="contact-phone" name="phone" type="tel" autocomplete="tel" required />
+            <svg width="18" height="24" aria-hidden="true"><use href="./images/icons.svg#phone"></use></svg>
+          </div>
+          <label for="contact-email">Email</label>
+          <div class="modal-field">
+            <input id="contact-email" name="email" type="email" autocomplete="email" required />
+            <svg width="18" height="24" aria-hidden="true"><use href="./images/icons.svg#email"></use></svg>
+          </div>
+          <label for="contact-comment">Comment</label>
+          <textarea id="contact-comment" name="comment" placeholder="Text input"></textarea>
+          <div class="privacy-field">
+            <input id="contact-privacy" class="sr-only" name="privacy" type="checkbox" value="accepted" required />
+            <label for="contact-privacy">
+              <span class="privacy-check">
+                <svg width="10" height="8" aria-hidden="true"><use href="./images/icons.svg#check"></use></svg>
+              </span>
+              I accept the terms and conditions of the <a class="privacy-link" href="#privacy-policy">Privacy Policy</a>
+            </label>
+          </div>
+          <p id="privacy-policy" class="sr-only">The demo form keeps contact details in your browser.</p>
+          <button class="hero-button modal-submit" type="submit">Send</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </div>
+    <script src="./js/forms.js" defer></script>
+    <script src="./js/mobile-menu.js" defer></script>
+  </body>
+</html>
+
+
+
