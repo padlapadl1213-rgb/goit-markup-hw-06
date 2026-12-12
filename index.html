@@ -309,22 +309,30 @@
       </div>
     </footer>
     <div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden>
-      <button class="mobile-menu-close" type="button" data-close-menu aria-label="Close navigation">
-        <svg width="8" height="8" aria-hidden="true"><use href="./images/icons.svg#close"></use></svg>
-      </button>
-      <nav aria-label="Mobile primary">
-        <ul class="mobile-menu-links">
-          <li><a href="#features">Features</a></li>
-          <li><a href="#team">Team</a></li>
-          <li><a href="#portfolio">Portfolio</a></li>
+      <div class="container mobile-menu-content">
+        <button class="mobile-menu-close" type="button" data-close-menu aria-label="Close navigation">
+          <svg width="8" height="8" aria-hidden="true"><use href="./images/icons.svg#close"></use></svg>
+        </button>
+        <nav aria-label="Mobile primary">
+          <ul class="mobile-menu-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+          </ul>
+        </nav>
+        <address class="mobile-menu-contacts">
+          <ul>
+            <li><a href="tel:+110001111111">+11 (000) 111-11-11</a></li>
+            <li><a href="mailto:info@devstudio.com">info@devstudio.com</a></li>
+          </ul>
+        </address>
+        <ul class="mobile-menu-social">
+          <li><a class="social-link" href="https://instagram.com/" aria-label="Instagram"><svg width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#instagram"></use></svg></a></li>
+          <li><a class="social-link" href="https://twitter.com/" aria-label="Twitter"><svg width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#twitter"></use></svg></a></li>
+          <li><a class="social-link" href="https://facebook.com/" aria-label="Facebook"><svg width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#facebook"></use></svg></a></li>
+          <li><a class="social-link" href="https://linkedin.com/" aria-label="LinkedIn"><svg width="24" height="24" aria-hidden="true"><use href="./images/icons.svg#linkedin"></use></svg></a></li>
         </ul>
-      </nav>
-      <address class="mobile-menu-contacts">
-        <ul>
-          <li><a href="tel:+110001111111">+11 (000) 111-11-11</a></li>
-          <li><a href="mailto:info@devstudio.com">info@devstudio.com</a></li>
-        </ul>
-      </address>
+      </div>
     </div>
     <div id="modal" class="backdrop" hidden>
       <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
