@@ -32,3 +32,22 @@
 .team .social-link:focus {
   background-color: #404bbf;
 }
+
+.team-list { flex-direction: column; gap: 72px; }
+.team-list { align-items: center; }
+.team-card { width: 264px; max-width: 100%; }
+
+@media (min-width: 768px) {
+  .team-list { flex-flow: row wrap; gap: 72px 24px; }
+  .team-list { max-width: 552px; margin-inline: auto; }
+  .team-card { flex: 0 0 264px; }
+}
+
+@media (min-width: 1158px) {
+  .team-list { gap: 24px; }
+  .team-list { max-width: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .team .social-link { transition: none; }
+}

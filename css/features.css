@@ -12,3 +12,20 @@
   border-radius: 4px;
   background-color: #f4f4fd;
 }
+
+.feature-icon { display: none; }
+.features-list { flex-direction: column; gap: 72px; }
+.features-title { text-align: center; font-size: 36px; font-weight: 700; line-height: 1.11; }
+
+@media (min-width: 768px) {
+  .features-list { flex-flow: row wrap; gap: 72px 24px; }
+  .features-item { flex: 0 0 calc((100% - 24px) / 2); }
+  .features-title { text-align: left; }
+}
+
+@media (min-width: 1158px) {
+  .feature-icon { display: grid; }
+  .features-list { gap: 24px; }
+  .features-item { flex: 1; }
+  .features-title { font-size: 20px; font-weight: 500; line-height: 1.2; }
+}

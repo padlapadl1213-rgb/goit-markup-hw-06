@@ -12,17 +12,30 @@
   position: fixed;
   z-index: 2;
   inset: 0;
-  display: none;
   overflow: auto;
-  padding: 72px 16px 40px;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
   background: #fff;
 }
 
+.mobile-menu[hidden] { display: none; }
+
 .mobile-menu.is-open {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobile-menu-content {
+  position: relative;
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  min-height: 100%;
+  padding-block: 72px 40px;
 }
+
+.mobile-menu-toggle { margin-left: auto; }
 
 .mobile-menu-close {
   position: absolute;
@@ -41,12 +54,21 @@
 }
 
 .mobile-menu-links {
+  color: #2e2f42;
   font-size: 36px;
   font-weight: 700;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  gap: 40px;
 }
 
 .mobile-menu-contacts {
   margin-top: auto;
+  padding-top: 40px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
   font-style: normal;
   overflow-wrap: anywhere;
 }
@@ -59,3 +81,6 @@
   .mobile-menu-toggle,
   .mobile-menu.is-open { display: none; }
 }
+.mobile-menu-social { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 48px; }
+.mobile-menu-social .social-link { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; color: #f4f4fd; background: #4d5ae5; }
+.mobile-menu-social svg { fill: currentColor; }
