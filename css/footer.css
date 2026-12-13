@@ -148,17 +148,17 @@
 .subscribe-fields { justify-content: center; gap: 16px; }
 
 @media (min-width: 768px) {
-  .footer .container { flex-flow: row wrap; align-items: flex-start; gap: 72px 24px; padding-inline: 108px 16px; }
+  .footer .container { flex-flow: row wrap; align-items: flex-start; gap: 72px 24px; max-width: 584px; padding-inline: 16px; }
   .footer .container > :first-child { text-align: left; }
   .footer-social-title { text-align: left; }
   .subscribe-title { text-align: left; }
-  .subscribe-fields { justify-content: flex-start; }
+  .subscribe-fields { justify-content: flex-start; column-gap: 24px; }
   .subscribe-fields input { width: 264px; }
 }
 
 @media (min-width: 1158px) {
   .footer { padding-block: 100px; }
-  .footer .container { padding-inline: 15px; gap: 0; }
+  .footer .container { max-width: 1158px; padding-inline: 15px; gap: 0; }
   .footer .container > :first-child { margin-right: 120px; }
   .subscribe-form { width: auto; margin-left: auto; }
 }

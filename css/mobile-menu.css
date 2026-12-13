@@ -81,6 +81,6 @@
   .mobile-menu-toggle,
   .mobile-menu.is-open { display: none; }
 }
-.mobile-menu-social { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 48px; }
+.mobile-menu-social { display: flex; flex-wrap: wrap; gap: 40px; margin-top: 48px; }
 .mobile-menu-social .social-link { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; color: #f4f4fd; background: #4d5ae5; }
 .mobile-menu-social svg { fill: currentColor; }
